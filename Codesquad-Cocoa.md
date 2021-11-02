@@ -1,6 +1,6 @@
 Welcome to the codesquad wiki!
 
-# 코드스쿼드 코코아 Day1
+# Day 1
 ## Java 를 얕봤던걸까?
 
 - 많은 추천과 기대가 있었던 코드스쿼드 대망의 첫 날
