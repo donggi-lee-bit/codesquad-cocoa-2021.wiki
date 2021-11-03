@@ -1,3 +1,5 @@
+sout 과 log 의 차이점이 궁금했다.
+
 ```java
 package com.company.RandomChoice;
 
