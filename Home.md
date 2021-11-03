@@ -3,3 +3,5 @@ Welcome to the codesquad wiki!
 [Day 1](https://github.com/donggi-lee-bit/codesquad/wiki/Day-1)
 
 [Day 2](https://github.com/donggi-lee-bit/codesquad/wiki/Day2)
+
+[객체지향 생활체조 규칙](https://github.com/donggi-lee-bit/codesquad/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%EC%83%9D%ED%99%9C%EC%B2%B4%EC%A1%B0-%EA%B7%9C%EC%B9%99)
