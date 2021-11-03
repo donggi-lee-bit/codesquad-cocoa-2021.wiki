@@ -1,3 +1,3 @@
 Welcome to the codesquad wiki!
 
-Day 1
+[Day1](https://github.com/donggi-lee-bit/codesquad/wiki/Day-1)
