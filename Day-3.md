@@ -21,3 +21,12 @@ public class HelloWorld {
   }
 }
 ```
+아직 이미지 추가하는 방법을 잘 모르겠다.
+Hello World! 에 해당하는 줄을 이야기하자면
+11월 03, 2021 2:12:58 오후 com.company.RandomChoice.HelloWorld main
+INFO: Hello World!
+이렇게 출력된다.
+
+System.out 으로 로그를 찍을 경우 에러 발생 시추적할 수 있는 정보가 없다.
+협업하는 개발자들을 위해 로깅 라이브러리를 사용해야 할 필요가 있다.
+로그를 따로 설정할 수도 있는데 이건 추후에 공부할 예정이다.
