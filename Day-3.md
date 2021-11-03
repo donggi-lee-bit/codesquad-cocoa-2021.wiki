@@ -9,14 +9,17 @@
 ### Java Collection
 
 Collection - 순서나 집합의 저장공간
-    + ㅇ
+    - List : 순서가 있는 저장공간
+        - ArrayList : 순서가 있고, 중복 데이터를 허용한다.
+        - LinkedList
+        - Vector  
+    - Set : 집합적 저장공간
+        - HashSet : 순서가 없고, 중복 데이터를 허용하지 않는다.
+        - TreeSet
 
+    - Queue 
 
-
-
-
-
-
+    - Map
 
 ### sout 과 log 차이
 
