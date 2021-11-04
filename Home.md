@@ -3,7 +3,7 @@ Welcome to the codesquad wiki!
 - 1주차
     - [Day 1](https://github.com/donggi-lee-bit/codesquad/wiki/Day-1)
 
-[Day 2](https://github.com/donggi-lee-bit/codesquad/wiki/Day2)
+    - [Day 2](https://github.com/donggi-lee-bit/codesquad/wiki/Day2)
 
 [Day 3](https://github.com/donggi-lee-bit/codesquad/wiki/Day-3)
 
