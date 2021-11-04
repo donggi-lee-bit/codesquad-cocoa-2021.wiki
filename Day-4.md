@@ -14,14 +14,14 @@ public class Example {
 
     public static int myDouble(int n) {
         n = n * 2;
-        System.out.println(n):
+        System.out.println(n); // 6
         return n;
     }
 
     public static void main(String[] args) {
         int x = 3;
         int y = myDouble(x);
-        System.out.println(x);
+        System.out.println(x); // 3
     }
 }
 ```
