@@ -8,3 +8,6 @@
 
 ## Call by Value, Call by Reference
 
+<p> 먼저 Java 에서 결국 Call by Reference 는 없고, Call by Value 만 있다고 보면 된다. <br>
+
+
