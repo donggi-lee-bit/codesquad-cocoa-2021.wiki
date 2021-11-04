@@ -26,8 +26,11 @@ public class Example {
 ```
 <p>
 x 를 출력하면 3이 나올 것이고, y 를 출력하면 6이 나온다.<br>
+<br>
 main 메소드를 실행하면 지역변수인 int x 는 stack 에 데이터가 쌓이게 된다.<br>
+<br>
 그 위로 변수 y 가 쌓이는데 myDouble 메소드는 객체이기 때문에 Heap 영역에 데이터가 존재하지만 <br>
+<br>
 stack 으로 호출되었다가 return이 되면서 stack 에 쌓였던 myDouble 에 해당하는 데이터는 삭제된다. <br>
 </p>
 
