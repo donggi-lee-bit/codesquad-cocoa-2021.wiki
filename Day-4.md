@@ -2,7 +2,7 @@
 (호눅스가 설명한 걸 내가 이해한 걸 기준으로 이야기 할 것이다)
 자료구조로 코드 영역, Static, Stack, Heap 영역이 있다.
 - 지역변수는 Stack 에 저장된다.
-- 모든 객체는 Heap 에 저장된다.
+- 모든 객체는 Heap 에 저장된다. <br>
 이 두 가지를 알고 있으면 아래 Call by Value 에 대해 이해하기가 어렵지 않다.
 
 ## Call by Value, Call by Reference
