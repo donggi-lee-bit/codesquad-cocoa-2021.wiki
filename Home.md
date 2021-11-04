@@ -1,4 +1,4 @@
-Welcome to the codesquad wiki!
+Welcome to the codesquad wiki! (2021.11.01 ~ )
 
 - 1주차
     - [Day 1](https://github.com/donggi-lee-bit/codesquad/wiki/Day-1)
