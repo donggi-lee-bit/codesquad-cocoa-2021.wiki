@@ -26,13 +26,11 @@ public class Example {
 }
 ```
 <p>
-x를 출력하면 3이 나올 것이고, y를 출력하면 6이 나온다.<br>
+main 메소드를 실행하면 지역변수인 int x는 숫자 3을 가지고있다. x는 stack에 데이터가 쌓이게 된다.<br>
 <br>
-main 메소드를 실행하면 지역변수인 int x는 stack에 데이터가 쌓이게 된다.<br>
+그 위로 변수 y에는 값이 6을 갖게 되는데 myDouble 메소드가 객체이기 때문에 Heap 영역에 데이터가 존재하지만 <br>
 <br>
-그 위로 변수 y가 쌓이는데 myDouble 메소드는 객체이기 때문에 Heap 영역에 데이터가 존재하지만 <br>
-<br>
-stack으로 호출되었다가 return이 되면서 stack에 쌓였던 myDouble에 해당하는 데이터는 삭제된다. <br>
+stack으로 호출되었다가 return 6을 반환하면서 stack에 쌓였던 myDouble에 해당하는 데이터는 삭제된다. <br>
 </p>
 
 # 배열에서의 Call by Value
@@ -56,14 +54,34 @@ public class Example {
     System.out.println("1. main에서 지역 변수에 의한 print는 : " + a[0]); // 0
     foo(a);
     System.out.println("2. main에서 foo에 의한 print는 : " + a[0]); // 100
+    a[0] = 0;
     boo(a);
-    System.out.println("4. main에서 boo에 의한 print는 : " + a[0]); // 100
+    System.out.println("4. main에서 boo에 의한 print는 : " + a[0]); // 0
   }
 }
 ```
 
 <p>
-첫번째 sout은 0, 두번째 sout은 100으로 출력된다.<br>
-foo 메소드는 앞서 이야기한 것처럼 객체이기 때문에 Heap 영역에 
+첫번째 sout은 0을 출력하는데, 배열을 선언 할 때 new 로 선언하게 되면 배열의 인덱스가 각각 0으로 초기화되어서 생성된다.<br>
+두번째 sout은 foo 메소드에 의해서 인덱스 0의 값이 0에서 100으로 초기화된다.<br>
+이 때 앞서 이야기한 것처럼 배열 또한 객체이기 때문에 Heap 영역에 데이터가 저장되지만 main 메소드에서 호출되었을 때 <br>
+stack에 데이터가 저장되지만 return 값을 반환하면서 stack에서 foo의 데이터는 사라진다.<br>
+<br>
+boo 메소드가 호출되었을 때 메소드 내에 있는 print는 a[0]이 100으로 출력되지만<br>
+main에서 boo가 호출되었지만 4번째 print가 0을 출력하는 건, <br>
+boo 메소드에서 배열 a는 main의 배열 a와는 전혀 다른 변수이다.<br>
+main에 있는 배열 a에는 boo 메소드가 아무 영향을 주지 않았기 때문이다.<br>
+</p>
+
+<p>
+String은 값을 바꿀 수 없다(?)<br>
+이터뮬 뭐였는데<br>
+int x = 3;<br>
+x = 4;<br>
+는 바뀌지만<br>
+String str = "야";<br>
+str = "뭐";<br>
+이건 다른 주소값을 가진 str 에 뭐라는 값이 들어갔다.<br>
+두 개의 str 주소값이 생긴것이고, 앞의 str은 garbage data가 되어서 GC가 처리한다.<br>
 </p>
 
