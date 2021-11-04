@@ -10,6 +10,13 @@
 
 먼저 Java 에서 결국 Call by Reference 는 없고, Call by Value 만 있다고 보면 된다.<br>
 ```java
-public static void 
+public static int myDouble(int n) {
+    return n * 2;
+}
+
+public static void main {
+    int x = 3;
+    int y = myDouble(x);
+}
 ```
 
