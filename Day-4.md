@@ -16,7 +16,7 @@ public class Example {
         return n * 2;
     }
 
-    public static void main {
+    public static void main(String[] args) {
         int x = 3;
         int y = myDouble(x);
         System.out.println(x);
@@ -39,19 +39,6 @@ stack 으로 호출되었다가 return이 되면서 stack 에 쌓였던 myDouble
 그렇다면 배열에서의 값은 어떻게 될까
 </p>
 ```java
-
-public class Example {
-
-  public static int foo(int[] arr) {
-    return arr[0] = 100;
-  }
-
-  public static void main(String[] args) {
-    int[] arr = new int[5];
-    System.out.println(arr[0]);
-    foo(arr);
-    System.out.println(arr[0]);
-  }
-}
+d
 ```
 
