@@ -37,6 +37,18 @@ stack 으로 호출되었다가 return이 되면서 stack 에 쌓였던 myDouble
 # 배열에서의 Call by Value
 그렇다면 배열에서의 값은 어떻게 될까
 ```java
-d
+public class Example {
+
+  public static int foo(int[] arr) {
+    return arr[0] = 100;
+  }
+
+  public static void main(String[] args) {
+    int[] arr = new int[5];
+    System.out.println(arr[0]);
+    foo(arr);
+    System.out.println(arr[0]);
+  }
+}
 ```
 
