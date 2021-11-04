@@ -39,6 +39,7 @@ stack 으로 호출되었다가 return이 되면서 stack 에 쌓였던 myDouble
 그렇다면 배열에서의 값은 어떻게 될까
 </p>
 ```java
+
 public class Example {
 
   public static int foo(int[] arr) {
