@@ -45,19 +45,19 @@ public class Example {
   }
 
   public static void boo(int[] a) {
-  a = new int[3];
-  a[0] = 100;
-  System.out.println(a[0]);
+    a = new int[3];
+    a[0] = 100;
+    System.out.println("3. boo에서 print는 : " + a[0]); // 100
   }
 
   public static void main(String[] args) {
     int[] a = new int[5];
     a[0] = 0;
-    System.out.println(a[0]);
+    System.out.println("1. main에서 지역 변수에 의한 print는 : " + a[0]); // 0
     foo(a);
-    System.out.println(a[0]);
+    System.out.println("2. main에서 foo에 의한 print는 : " + a[0]); // 100
     boo(a);
-    System.out.println(a[0]);
+    System.out.println("4. main에서 boo에 의한 print는 : " + a[0]); // 100
   }
 }
 ```
