@@ -9,7 +9,10 @@
 - LTS는 일반적인 경우보다 장기간에 걸쳐 지원하도록 특별히 고안된 소프트웨어의 버전 또는 에디션.<br>
 - JDK 8, 11이 LTS 지원 버전
 
-### stream
+### Stream
+- Stream과 Collection의 차이는 데이터 계산을 하는 시점
+  - Stream은 요청이 왔을 때만 요소를 계산을 하는 고정된 자료구조
+  - Collection은 현재 자료구조가 포함하는 모든 데이터를 메모리에 저장하는 자료구조
 
 ```java
 public class Example {
@@ -76,3 +79,6 @@ public class Example {
 
 }
 ```
+
+- 공부해야할 keyword
+  - stream reduce 
