@@ -23,15 +23,15 @@ public class Example {
     list.add(3);
     list.add(4);
     list.add(5);
-
+    // true를 반환하는 모든 요소를 포함하는 스트림을 반환
     List<Integer> results = list.stream()
         .filter(i -> i > 0)
         .collect(Collectors.toList());
-
+    // 중복제거
     List<Integer> filtered = list.stream()
         .distinct()
         .collect(Collectors.toList());
-
+    // 중복제거
     Set<Integer> filtered2 = list.stream()
         .collect(Collectors.toSet());
 
