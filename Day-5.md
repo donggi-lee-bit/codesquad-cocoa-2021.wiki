@@ -79,6 +79,7 @@ public class Example {
 
 }
 ```
+[Stream 참조한 곳](https://galid1.tistory.com/674)
 
 ---
 - 공부해야할 keyword
