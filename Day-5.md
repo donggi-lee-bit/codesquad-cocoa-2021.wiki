@@ -81,6 +81,12 @@ public class Example {
 ```
 [Stream 참조한 곳](https://galid1.tistory.com/674)
 
+### Enum
+- Enumeration, 열거형이라고 불리며, 서로 연관된 상수들의 집합을 말한다.
+- 자바에서 final static String, int 같은 기본자료형의 값을 Enum으로 대체하여 사용할 수 있다.
+- 더 해야함
+
 ---
 - 공부해야할 keyword
   - stream reduce 
+  - enum
