@@ -1,3 +1,8 @@
+- 오늘 keyword
+  - enum
+  - stream reduce
+  - collection
+
 [Collection 볼 자료](https://www.crocus.co.kr/1553) <br>
 둥근해가 떴다. <br>
 사실 오늘 비가 온다. 춥다. <br>
