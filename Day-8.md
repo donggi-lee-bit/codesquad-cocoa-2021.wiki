@@ -1,1 +1,6 @@
 [Collection 볼 자료](https://www.crocus.co.kr/1553)
+둥근해가 떴다. <br>
+사실 오늘 비가 온다. 춥다. <br>
+이번 주는 어떤 한 주가 될 것인가 <br>
+
+---
