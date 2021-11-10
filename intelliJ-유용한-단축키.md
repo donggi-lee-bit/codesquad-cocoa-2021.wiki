@@ -5,3 +5,4 @@
 - 라인 복사 : command + D
 - 라인 삭제 : command + Delete
 - **같은 단어 선택** : Control + G
+- **해당 메소드로 이동** : command + option + B
