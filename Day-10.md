@@ -51,3 +51,7 @@ public class ExceptionApp {
 ### try with resource
 - Java 7부터 생긴 AutoCloseable이 클래스에 포함되어있으면 try with resource 문법을 사용할 수 있다.
 - FileWriter 클래스를 사용하고 close()를 해줘야하는데 try with resource 문법을 사용하면 자바가 내부에서 자동으로 처리해준다.
+
+## Argument & Parameter
+### 매개변수(parameter)란 함수의 정의에서 전달받은 인수를 함수 내부로 전달하기 위해 사용하는 변수
+### 인수(argument)란 함수가 호출될 때 함수로 값을 전달해주는 값.
