@@ -20,5 +20,5 @@
 - CLI (Command Line Interface) : Windows CMD, MAC Terminal에서 사용
   - 명령어를 이용하여 시스템과 상호작용
   - GUI에 비해 메모리 사용량이 적고 실행속도가 빠르나, 명령어를 알아야 한다
-<br>
+
 [참조 링크](https://mjmjmj98.tistory.com/34)
