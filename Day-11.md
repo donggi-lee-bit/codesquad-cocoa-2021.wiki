@@ -22,3 +22,15 @@
   - GUI에 비해 메모리 사용량이 적고 실행속도가 빠르나, 명령어를 알아야 한다
 
 [참조 링크](https://mjmjmj98.tistory.com/34)
+
+# Shell 구현
+
+
+
+
+
+
+
+
+## main.java 를 제외하고 나머지 클래스는 디렉토리에 넣어놓고 import 해서 사용하시는 분의 코드를 보았다.
+- Main.java 파일 클래스 위에 가져올 클래스를 추가하는데 ex) import **DirectoryName.ClassName;**
