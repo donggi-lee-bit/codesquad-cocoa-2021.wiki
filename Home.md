@@ -22,3 +22,4 @@ Welcome to the codesquad wiki! (2021.11.01 ~ )
 [intelliJ 유용한 단축키](https://github.com/donggi-lee-bit/codesquad/wiki/intelliJ-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EB%8B%A8%EC%B6%95%ED%82%A4) <br><br>
 [운영체제](https://github.com/donggi-lee-bit/codesquad/wiki/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C) <br><br>
 [오토박싱오토언박싱](https://github.com/donggi-lee-bit/codesquad/wiki/%EC%98%A4%ED%86%A0%EB%B0%95%EC%8B%B1,-%EC%98%A4%ED%86%A0%EC%96%B8%EB%B0%95%EC%8B%B1)
+[java map](https://github.com/donggi-lee-bit/codesquad/wiki/map)
