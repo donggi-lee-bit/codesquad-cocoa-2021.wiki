@@ -48,3 +48,6 @@ System.out.println(map.remove("people")); // Key 값에 해당되는 아이템(k
 ```java
 System.out.println(map.size()); // size 메소드는 Map의 갯수를 리턴
 ```
+
+- LinkedHashMap : 입력한 순서대로 데이터 출력
+- TreeMap : 입력한 Key의 소트 순으로 데이터 출력
