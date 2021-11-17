@@ -18,3 +18,33 @@
 - Merge 할 게 있다면 git pull real-blog(remote 별명)
 - 없다면 newbranch를 한번 pull 해야 기존 브랜치로 옮길 수 있다
 - pull 해준 뒤 git checkout (-b는 붙이지 않음) 기존브랜치를 입력하여 기존 브랜치로 돌아가준다
+
+## Map
+- map 에 저장되는 데이터는 Key-Value 형식이다
+  - key 는 중복이 안된다
+  - key 없는 value 는 없다
+  - value 없는 key 는 없음
+  - value 중복 가능
+
+### HashMap
+```java
+HashMap<String, String> map = new HashMap<String, String>();
+map.put("people", "사람"); // put 메소드 이용하여 map에 String type 의 Key, Value 입력
+map.put("baseball", "야구");
+```
+
+```java
+System.out.println(map.get("people")); // get 메소드를 이용하여 people의 value 출력
+```
+
+```java
+System.out.println(map.containsKey("people")); // containsKey 메소드는 맵에 해당 키가 있는지 조사하여 결과값을 리턴한다
+```
+
+```java
+System.out.println(map.remove("people")); // Key 값에 해당되는 아이템(key, value) 삭제한 후 value 값을 리턴한다.
+```
+
+```java
+System.out.println(map.size()); // size 메소드는 Map의 갯수를 리턴
+```
