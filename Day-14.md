@@ -1,1 +1,1 @@
-이제야 ~ 쓴다
+## Scanner의 next() 와 nextLine()
