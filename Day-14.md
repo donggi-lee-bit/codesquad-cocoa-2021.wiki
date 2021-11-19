@@ -1,1 +1,5 @@
-## Scanner의 next() 와 nextLine()
+## Scanner의 next() 와 nextLine()의 차이
+- 구현을 하는데 문자열을 입력받아 그걸 split 해주는 과정에서 오류를 맞이했다
+- nextLine()은 문자열을 입력 받고 스캐너 커서를 아래로 이동시켜준다
+- next()는 공백 앞까지만 입력을 받는다
+- 평소에 next와 nextLine의 차이를 모르고 쓰다보니 이런 오류를 발생시키게 된 것 같다
