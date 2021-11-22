@@ -96,3 +96,8 @@ class ExampleThread implements Runnable {
   - interrupt() 메소드는 스레드가 일시 정지 되어있을 때 InterruptedException 예외를 발생시키는 역할을 한다
   - 해당 메소드를 사용하기 위해서는 종료하고 싶은 메소드가 일시 정지 되어있어야 정지가 가능하다
   - 스레드가 실행 대기 또는 실행 중일 때 interrupt() 메소드가 실행되면 InterruptedException 예외가 발생하지 않고, 스레드가 나중에 일시 정지가 되면 InterruptedException 예외가 발생한다
+
+### 한글 시계 스레드 정지
+- 구현한 한글 시계의 정지 구현이 안 된다
+  - "q"를 입력하면 스레드를 정지하고 싶었다
+  - "q"를 입력해도 정지가 되지 않고 계속 스레드가 작동된다.
