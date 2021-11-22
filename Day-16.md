@@ -20,3 +20,7 @@ public class MyThread extends Thread {
   }
 }
 ```
+- Thread 클래스를 상속 받을 클래스를 하나 만들었다
+  - run() 메소드를 만든다
+  - while문 내부에 try catch를 사용해서 한글 시계를 실행시킨다
+  - 시계는 4초에 한 번씩 실행되고 나머지 시간동안 실행 대기 상태가 된다.
