@@ -34,3 +34,6 @@ private void clock(String s) {
     }
   }
 ```
+- 스레드를 실행 시키는 메소드다
+  - 클래스를 인스턴스로 가져온다
+  - "clock" 이라는 String이 들어오면 스레드를 start() 메소드를 이용해서 실행시킨다
