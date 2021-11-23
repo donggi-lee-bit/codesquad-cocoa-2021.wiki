@@ -76,3 +76,7 @@ public class Student extends Human {
   - method1 메소드를 오버라이드했다.
   - method1 메소드를 호출하게되면, 부모 클래스의 method1 을 찾지 않고 자식 클래스의 method1 을 찾는다.
   - method1 을 실행시키면 자식 클래스에 적힌 sout 내용이 출력된다.
+
+## Adapter
+
+<img width="728" alt="스크린샷 2021-11-24 오전 4 29 12" src="https://user-images.githubusercontent.com/73376468/143090976-070e9b7a-f86b-487f-8859-5ed094b05c5a.png">
