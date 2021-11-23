@@ -31,3 +31,41 @@ public class Hello {
   - ```b.addActionListener((e) -> { System.out.println("Wow!"); });```
   - 위와 같은 낯선 람다식의 코드가 사용되었다.
   - e 는 addActionListener 메소드에 대한 인자값..? **나중에 알면 고쳐야지**
+
+## Override
+- 부모 클래스에 있는 메소드를 자식 클래스에서 재정의한다. 
+- 부모 클래스의 메소드를 자식 클래스에서 동일한 이름으로 재정의하면, 부모 클래스 메소드를 찾지 않고 자식 클래스의 메소드를 호출한다
+
+```java
+public class Human {
+
+  public Human() {
+    System.out.println("4. Human class 입니다 ");
+  }
+
+  public void method1() {
+    System.out.println("5. Human class의 method1입니다");
+  }
+
+  public void method2() {
+    System.out.println("6. Human class의 method2입니다");
+  }
+}
+```
+
+```java
+public class Student extends Human {
+
+  public Student() {
+    System.out.println("1. 자식 클래스로 사용 될 Student 클래스입니다");
+  }
+  @Override
+  public void method1() {
+    System.out.println("2. 오버라이드 했습니다. 자식 클래스의 method1 입니다.");
+  }
+
+  public void method3() {
+    System.out.println("3. 자식 클래스의 method3입니다");
+  }
+}
+```
