@@ -52,6 +52,8 @@ public class Human {
   }
 }
 ```
+- 부모 클래스로 만든 Human class이다.
+  - 앞에 붙인 번호는 sout으로 출력하면서 어떤 메소드부터 출력되는지 알고 싶어 붙였다.
 
 ```java
 public class Student extends Human {
@@ -69,3 +71,8 @@ public class Student extends Human {
   }
 }
 ```
+- 자식 클래스로 만든 Student 클래스다.
+  - Human 클래스를 상속 받고 있다.
+  - method1 메소드를 오버라이드했다.
+  - method1 메소드를 호출하게되면, 부모 클래스의 method1 을 찾지 않고 자식 클래스의 method1 을 찾는다.
+  - method1 을 실행시키면 자식 클래스에 적힌 sout 내용이 출력된다.
