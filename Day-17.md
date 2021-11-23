@@ -29,3 +29,5 @@ public class Hello {
 ```
 - Button 클래스로 만든 구현체 b에 람다식을 이용해서 이벤트를 주었다
   - ```b.addActionListener((e) -> { System.out.println("Wow!"); });```
+  - 위와 같은 낯선 람다식의 코드가 사용되었다.
+  - e 는 addActionListener 메소드에 대한 인자값..? **나중에 알면 고쳐야지**
