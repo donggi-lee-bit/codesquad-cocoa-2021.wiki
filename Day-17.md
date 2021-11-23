@@ -28,4 +28,4 @@ public class Hello {
 }
 ```
 - Button 클래스로 만든 구현체 b에 람다식을 이용해서 이벤트를 주었다
-  - ```b.addActionListener```
+  - ```b.addActionListener((e) -> { System.out.println("Wow!"); });```
