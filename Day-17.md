@@ -2,3 +2,28 @@
 
 # Java Awt 이벤트
 
+```java
+import java.awt.Button;
+import java.awt.Frame;
+
+public class Hello {
+
+  public static void main(String[] args) {
+    Frame f = new Frame("Login");
+    f.setSize(300, 200);
+    f.setLayout(null);
+
+    Button b = new Button("donggi");
+
+    b.addActionListener((e) -> {
+      System.out.println("Wow!!");
+    });
+
+    b.setSize(100, 30);
+    b.setLocation(100, 50);
+
+    f.add(b);
+    f.setVisible(true);
+  }
+}
+```
