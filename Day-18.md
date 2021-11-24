@@ -54,3 +54,98 @@ public class ScrollbarTest {
 - Scrollbar
   - Scrollbar는 위의 TextArea와 같이 사용하면 더 많은 text를 담을 수 있게 해준다.
   - 볼륨설정, 속도조절, 색상 선택에도 사용 가능하다
+
+### Canvas
+```java
+import java.awt.Canvas;
+import java.awt.Color;
+import java.awt.Frame;
+
+public class CanvasTest {
+
+  public static void main(String[] args) {
+    Frame f = new Frame("CanvasTest");
+    f.setSize(300, 200);
+    f.setLayout(null);
+
+    Canvas c = new Canvas();
+    c.setBackground(Color.pink);
+    c.setBounds(50, 50, 150, 100);
+
+    f.add(c);
+    f.setVisible(true);
+  }
+
+}
+```
+- Canvas
+  - Frame 위에 Canvas로 그림을 그리고, 글자를 적을 수 있는 공간을 만든다
+  - 주로 그림을 그리거나, 이미지를 위한 공간으로 사용된다
+  - 사용자 정의 컴포넌트를 만들 때도 사용된다
+
+### Panel
+```java
+import java.awt.Button;
+import java.awt.Color;
+import java.awt.Frame;
+import java.awt.Panel;
+
+public class PanelTest {
+
+  public static void main(String[] args) {
+    Frame f = new Frame("Panel");
+    f.setSize(300, 200);
+    f.setLayout(null);
+
+    Panel p = new Panel();
+    p.setBackground(Color.lightGray);
+    p.setSize(100, 100);
+    p.setLocation(50, 50);
+
+    Button ok = new Button("OK");
+
+    p.add(ok);
+    f.add(p);
+    f.setVisible(true);
+  }
+}
+```
+- Panel
+  - Panel 백그라운드 색상을 설정할 수 있다
+  - 버튼을 패널에 추가하면 버튼은 프레임이 아닌 패널에 위치하게된다
+  - Panel은 기본적으로 FlowLayout을 레이아웃 매니저로 사용하기 떄문에 패널에 포함된 버튼의 위치와 크기는 지정해 주지 않아도 된다
+  - 버튼이 패널에 포함되어 있을 때, 프레임의 레이아웃 매니저의 영향을 받지 않는다
+
+### ScrollPane
+
+```java
+import java.awt.Button;
+import java.awt.Color;
+import java.awt.Frame;
+import java.awt.Panel;
+import java.awt.ScrollPane;
+
+public class ScrollPaneTest {
+
+  public static void main(String[] args) {
+
+    Frame f = new Frame("ScrollPaneTest");
+    f.setSize(300, 200);
+
+    ScrollPane sp = new ScrollPane();
+    Panel p = new Panel();
+    p.setBackground(Color.pink);
+    p.add(new Button("첫번째"));
+    p.add(new Button("두번째"));
+    p.add(new Button("세번째"));
+    p.add(new Button("네번째"));
+
+    sp.add(p);
+    f.add(sp);
+    f.setVisible(true);
+  }
+}
+```
+- ScrollPane
+  - ScrollPane은 다른 컨테이너와는 다르게 하나의 컴포넌트만 포함시킬 수 있다
+  - 
