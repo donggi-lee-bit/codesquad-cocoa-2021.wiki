@@ -148,4 +148,6 @@ public class ScrollPaneTest {
 ```
 - ScrollPane
   - ScrollPane은 다른 컨테이너와는 다르게 하나의 컴포넌트만 포함시킬 수 있다
-  - 
+  - 포함된 컴포넌트의 크기가 ScrollPane 자신보다 클 경우 스크롤바를 이용해서 볼 수 있다.
+
+### Dialog
