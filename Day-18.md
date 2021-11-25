@@ -210,15 +210,47 @@ public class DialogTest2 {
     ok.addActionListener(new ActionListener() {
       @Override
       public void actionPerformed(ActionEvent e) {
-        info.setVisible(true);
-        info.dispose();
+//        info.setVisible(true); // Dialog를 안보이게 한다
+        info.dispose(); // Dialog를 메모리에서 없앤다
       }
     });
     info.add(msg);
     info.add(ok);
     f.setVisible(true);
-    info.setVisible(true);
+    info.setVisible(true); // Dialog를 화면에 보이게 한다
   }
 }
-
 ```
+- Dialog 버튼 활성화
+  - ok 버튼을 addActionListener 인터페이스를 사용하여 버튼을 활성화한다
+  - info.setVisible 이 Dialog를 안 보이게 한다고 하는데 잘 모르겠다
+  - info.dispose() Dialog를 ok 버튼을 눌러 없어지면 메모리에서 Dialog를 없앤다
+
+### FileDialog
+```java
+import java.awt.FileDialog;
+import java.awt.Frame;
+
+public class FileDialogTest {
+
+  public static void main(String[] args) {
+    Frame f = new Frame("Parent");
+    f.setSize(300, 200);
+
+    FileDialog fileOpen = new FileDialog(f, "파일열기", FileDialog.LOAD);
+
+    f.setVisible(true);
+    fileOpen.setDirectory("/Users/donggilee/Desktop/codesquad/clonedir/GuiProgram/src/com/donggi");
+    fileOpen.setVisible(true);
+
+    // 파일을 선택한 다음, FileDialog의 열기버튼을 누르면,
+    // getFile()과 getDirectory()를 이용해서 파일이름과 위치한 디렉토리를 얻을 수 있다.
+    System.out.println(fileOpen.getDirectory() + fileOpen.getFile());
+  }
+}
+```
+- FileDialog
+  - 파일을 열거나 저장할 때 사용하는 Dialog이다
+  - getDirectory()와 getFile()을 사용하여 파일 이름과 위치한 디렉토리를 볼 수 있다.
+  - 취소 시 null을 반환한다
+
