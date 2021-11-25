@@ -151,3 +151,74 @@ public class ScrollPaneTest {
   - 포함된 컴포넌트의 크기가 ScrollPane 자신보다 클 경우 스크롤바를 이용해서 볼 수 있다.
 
 ### Dialog
+
+```java
+import java.awt.Button;
+import java.awt.Dialog;
+import java.awt.FlowLayout;
+import java.awt.Frame;
+import java.awt.Label;
+
+public class DialogTest {
+
+  public static void main(String[] args) {
+    Frame f = new Frame("Parent");
+    f.setSize(300, 200);
+
+    Dialog info = new Dialog(f, "Information", true);
+    info.setSize(140, 90);
+    info.setLocation(50, 50);
+    info.setLayout(new FlowLayout());
+
+    Label msg = new Label("This is modal Dialog", Label.CENTER);
+    Button ok = new Button("OK");
+    info.add(msg);
+    info.add(ok);
+
+    f.setVisible(true);
+    info.setVisible(true);
+  }
+}
+```
+- Dialog
+  - 화면에 메시지 창을 보여줄 때 사용된다 (에러 알림, 삭제 하기 전 확인하는 알림)
+  - Dialog가 modal(필수응답)인 경우에는 부모로 지정된 Frame은 Dialog가 사라지기 전까 지는 사용할 수 없게 된다. 주로 사용자로부터 중요한 확인을 받아야 할 경우에 사용되며, Dialog의 modal값을 false로 설정한 경우에는 Dialog가 열려있더라도 부모 Frame을 사용할 수 있다.
+
+```java
+import java.awt.Button;
+import java.awt.Dialog;
+import java.awt.FlowLayout;
+import java.awt.Frame;
+import java.awt.Label;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+
+public class DialogTest2 {
+
+  public static void main(String[] args) {
+    Frame f = new Frame("Parent");
+    f.setSize(300, 200);
+
+    final Dialog info = new Dialog(f, "information", false);
+    info.setSize(140, 90);
+    info.setLocation(50, 50);
+    info.setLayout(new FlowLayout());
+
+    Label msg = new Label("This is modal Dialog", Label.CENTER);
+    Button ok = new Button("OK");
+
+    ok.addActionListener(new ActionListener() {
+      @Override
+      public void actionPerformed(ActionEvent e) {
+        info.setVisible(true);
+        info.dispose();
+      }
+    });
+    info.add(msg);
+    info.add(ok);
+    f.setVisible(true);
+    info.setVisible(true);
+  }
+}
+
+```
