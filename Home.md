@@ -30,6 +30,7 @@ Welcome to the codesquad wiki! (2021.11.01 ~ )
 ---
 - 5주차
   - [Day 21](https://github.com/donggi-lee-bit/codesquad/wiki/Day-21)
+  - [Day 22](https://github.com/donggi-lee-bit/codesquad/wiki/Day-22)
 ---
 [객체지향 생활체조 규칙](https://github.com/donggi-lee-bit/codesquad/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%EC%83%9D%ED%99%9C%EC%B2%B4%EC%A1%B0-%EA%B7%9C%EC%B9%99) <br><br>
 [intelliJ 유용한 단축키](https://github.com/donggi-lee-bit/codesquad/wiki/intelliJ-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EB%8B%A8%EC%B6%95%ED%82%A4) <br><br>
